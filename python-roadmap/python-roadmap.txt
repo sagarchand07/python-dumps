@@ -1,0 +1,116 @@
+Step 1: Set the Foundation (Week 1–2)
+
+    Goal: Get comfortable with Python basics.
+
+            📖 Topics to cover:
+
+            Installing Python & setting up VS Code/Jupyter Notebook
+
+            Printing & variables
+
+            Data types (int, float, string, bool)
+
+            Input & output
+
+            Operators (arithmetic, comparison, logical)
+
+            If-else statements
+
+            Loops (for, while)
+
+            Functions (def, return)
+
+            💡 Practice: Write small programs like a calculator, guessing game, or multiplication table.
+
+    Step 2: Core Python (Week 3–4)
+
+            Goal: Work with data and improve logic.
+
+            📖 Topics:
+
+            Lists, tuples, sets, dictionaries
+
+            String manipulation
+
+            Functions with arguments, default values
+
+            Scope (local vs global)
+
+            File handling (read/write files)
+
+            Exception handling (try/except)
+
+            💡 Practice:
+
+            Write a program to count words in a file.
+
+            Create a student grade calculator using dictionaries.
+
+            Step 3: Object-Oriented Programming (Week 5)
+
+            Goal: Learn how real-world software is structured.
+
+            📖 Topics:
+
+            Classes and objects
+
+            Constructors (__init__)
+
+            Methods and attributes
+
+            Inheritance & polymorphism
+
+            💡 Practice:
+
+            Create a BankAccount class with deposit/withdraw methods.
+
+            Build a Library class to manage books.
+
+            Step 4: Intermediate Skills (Week 6–7)
+
+            Goal: Learn libraries and real-world problem solving.
+
+            📖 Topics:
+
+            Modules & Packages (math, datetime, random)
+
+            Virtual environments (venv)
+
+            Using pip to install libraries
+
+            Introduction to NumPy & Pandas (data handling)
+
+            💡 Practice:
+
+            Analyze a CSV file using Pandas.
+
+            Build a to-do list app that saves tasks in a file.
+
+            Step 5: Projects & Specialization (Week 8+)
+
+            Goal: Apply your skills and choose a direction (web dev, data science, automation).
+
+            ⚡ Project ideas:
+
+            Web Dev (Flask/Django): Build a blog or notes app.
+
+            Data Science: Analyze a dataset (e.g., COVID data, stock prices).
+
+            Automation: Script to rename files, send emails, or scrape websites.
+
+            How to Learn Effectively
+
+            Daily practice: Even 30–60 min of coding daily is better than cramming.
+
+            Resources:
+
+            YouTube: Programming with Mosh, freeCodeCamp
+
+            Books: Automate the Boring Stuff with Python
+
+            Practice: HackerRank
+            , LeetCode
+
+            Method:
+
+            Watch/read → 2. Code examples → 3. Try on your own → 4. Debug & learn

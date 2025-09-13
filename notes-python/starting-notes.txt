@@ -1,0 +1,15 @@
+
+For python install we have 2 approaches
+   1) exe one     2) zip or tar portable one
+    System variable
+	Environment Variable
+	
+echo %PATH% : will give all system variable path
+	
+	
+IDE: Integrated development environment
+    will contain
+	
+	
+
+
